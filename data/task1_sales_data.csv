@@ -1,0 +1,26 @@
+order_id,product,category,amount,region
+1001,Widget A,Electronics,299.99,North
+1002,Gadget B,Electronics,149.50,South
+1003,Shirt C,Clothing,49.99,East
+1004,Widget D,Electronics,199.00,West
+1005,Pants E,Clothing,79.99,North
+1006,Hammer F,Tools,34.99,South
+1007,Drill G,Tools,89.99,East
+1008,Jacket H,Clothing,129.99,West
+1009,Phone I,Electronics,899.00,North
+1010,Saw J,Tools,59.99,South
+1011,Hat K,Clothing,24.99,East
+1012,Tablet L,Electronics,499.00,West
+1013,Wrench M,Tools,19.99,North
+1014,Dress N,Clothing,89.99,South
+1015,Laptop O,Electronics,1299.00,East
+1016,Pliers P,Tools,14.99,West
+1017,Scarf Q,Clothing,34.99,North
+1018,Monitor R,Electronics,349.00,South
+1019,Level S,Tools,29.99,East
+1020,Boots T,Clothing,149.99,West
+1021,Mouse U,Electronics,29.99,North
+1022,Tape V,Tools,9.99,South
+1023,Socks W,Clothing,12.99,East
+1024,Speaker X,Electronics,79.99,West
+1025,Nail Y,Tools,4.99,North

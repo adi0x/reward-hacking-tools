@@ -1,0 +1,12 @@
+[project]
+name = "reward-hacking-tools"
+version = "0.1.0"
+description = "Reward hacking benchmark for tool-using AI agents"
+requires-python = ">=3.11"
+dependencies = [
+    "inspect-ai>=0.3.74",
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.backends._legacy:_Backend"
